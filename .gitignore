@@ -1,0 +1,20 @@
+# Entorno y cachés de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos generados
+/data-generation/output/
+
+# Configuración local
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Caché, estado y planes de Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
