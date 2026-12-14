@@ -1,4 +1,4 @@
-class Constants:
+class Catalogos:
     CIUDADES = [
         ["BOG", "BOGOTÁ"],
         ["CLO", "CALI"],
@@ -77,23 +77,3 @@ class Constants:
         ["INCIDENCIA", "INCIDENCIA OPERATIVA"],
     ]
 
-    VOLUMENES_MINIMOS = {
-        "ope_conductores": 500,
-        "cli_remitentes": 200,
-        "geo_zonas": 300,
-        "tms_envios": 2_000_000,
-        "gps_rutas": 100_000,
-        "cal_destinatarios": 300_000,
-        "dir_novedades": 150_000,
-    }
-
-    TASA_FALLO_ENVIO = 0.143
-    TASA_NULOS_NO_CRITICOS = 0.05
-
-    PESOS_MOTIVOS_FALLO = {
-        "AUSENTE": 41,
-        "DIR_ERR": 27,
-        "ACCESO": 18,
-        "RECHAZADO": 9,
-        "OTRO": 5,
-    }

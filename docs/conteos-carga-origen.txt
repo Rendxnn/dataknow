@@ -1,0 +1,19 @@
+PostgreSQL 16.14 (Homebrew)
+tabla,filas
+ope_ciudades,10
+tipos_cliente,5
+tipos_zona,2
+tipos_documento,4
+tipos_vehiculo,4
+tipos_paquete,4
+estados_envio,5
+motivos_fallo,5
+canales_calificacion,4
+tipos_novedad,5
+geo_zonas,300
+cli_remitentes,200
+ope_conductores,500
+tms_envios,2000000
+gps_rutas,100000
+cal_destinatarios,300000
+dir_novedades,150000

@@ -1,1 +1,3 @@
 PyYAML
+pyarrow==26.0.1
+psycopg[binary]==3.3.10

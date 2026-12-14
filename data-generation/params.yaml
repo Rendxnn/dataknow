@@ -13,3 +13,15 @@ volumen:
   cal_destinatarios: 300000
   dir_novedades: 150000
 
+simulacion:
+  # Tasas expresadas como proporciones entre 0 y 1.
+  tasa_fallo_envio: 0.143
+  tasa_nulos_no_criticos: 0.05
+  # Pesos relativos aplicados únicamente a los envíos fallidos.
+  pesos_motivos_fallo:
+    AUSENTE: 41
+    DIR_ERR: 27
+    ACCESO: 18
+    RECHAZADO: 9
+    OTRO: 5
+
